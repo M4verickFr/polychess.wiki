@@ -1,6 +1,6 @@
 Project members : 🧑‍🤝‍🧑
 
-    CAULLIREAU Dorian
+    CAULLIREAU Dorian (Leader)
     PERROLLAZ Maverick
     KOEBERLE Célien
     GOBJI Zied

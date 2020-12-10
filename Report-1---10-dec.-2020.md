@@ -2,7 +2,7 @@
 
 ***
 
-**Tasks completed : **
+**Tasks completed :**
 
 ***
 

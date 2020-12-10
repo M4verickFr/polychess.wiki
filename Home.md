@@ -7,3 +7,4 @@ Project members : 🧑‍🤝‍🧑
     TORREGROSSA Alexandre
 
 Seance report :
+* Seance 10 dec. 2020

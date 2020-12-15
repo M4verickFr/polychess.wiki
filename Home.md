@@ -24,5 +24,7 @@ Project members : 🧑‍🤝‍🧑
     TORREGROSSA Alexandre
 
 Seance report :
-[Report of the session of 10 December 2020](https://github.com/M4verickFr/polychess/wiki/S%C3%A9ance-10-decembrehttps://github.chttps://github.com/M4verickFr/polychess/wiki/S%C3%A9ance-10-decembreom/M4verickFr/polychess/wiki/S%C3%A9ance-10-decembre)
+* [Report of the session of 10 December 2020](https://github.com/M4verickFr/polychess/wiki/S%C3%A9ance-10-decembre)
+* [Report of the session of 15 December 2020](https://github.com/M4verickFr/polychess/wiki/S%C3%A9ance-15-d%C3%A9cembre)
+
 

@@ -1,4 +1,4 @@
-# Séance du 10 décembre 2020
+# Séance du 10 décembre 2020 (en)
 
 **Objectif de la séance du 10 décembre 2020** 
 
@@ -13,7 +13,7 @@
 Création des groupes de travail, création et mise en place des outils de communications (Discord pour notre groupe). Mise en place du projet dans GIT-HUB et installation du projet sur l’environnement des membres du groupe. Découvrir les règles et le jeu d'échec en général. 
 Découverte de la librairie Chess de python. 
 
-# Session of 10 December 2020
+# Session of 10 December 2020 (fr)
 
 
 **Objective of the meeting of 10 December 2020** 

@@ -1,4 +1,4 @@
-# Séance du 15 décembre 2020
+# Séance du 15 décembre 2020 (fr)
 
 **Objectif de la séance du 15 décembre 2020** 
 
@@ -15,3 +15,21 @@
 4. Recherche sur l’algorithme Min/Max
 5. Implémentation de l’algorithme Min/Max
 6. Création du rapport de dossier de projet
+
+# Session of 15 December 2020 (en)
+
+**Objective of the meeting of 15 December 2020** 
+
+1. Go through the remaining tasks
+2. Check turn management problem (who should play?)
+3. Do AI movement management
+4. Researching the Min/Max Algorithm
+
+**Tasks carried out**
+
+1. Review of remaining / completed tasks
+2. Fix a bug on the management of tours
+3. Changing AI moves (looking for the best move and playing it)
+4. Research on the Min/Max algorithm
+5. Implementation of the Min/Max algorithm
+6. Creation of the project file report

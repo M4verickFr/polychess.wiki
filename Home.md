@@ -9,8 +9,8 @@ Membre du projet : 🧑‍🤝‍🧑
     TORREGROSSA Alexandre
 
 Rapport des séances :
-[Rapport de la séance du 10 décembre 2020](https://github.com/M4verickFr/polychess/wiki/S%C3%A9ance-10-decembreom)
-[Rapport de la séance du 15 décembre 2020](https://github.com/M4verickFr/polychess/wiki/S%C3%A9ance-15-d%C3%A9cembre)
+* [Rapport de la séance du 10 décembre 2020](https://github.com/M4verickFr/polychess/wiki/S%C3%A9ance-10-decembre)
+* [Rapport de la séance du 15 décembre 2020](https://github.com/M4verickFr/polychess/wiki/S%C3%A9ance-15-d%C3%A9cembre)
 
 
 # Polychess (en)

@@ -11,7 +11,7 @@ Membre du projet : 🧑‍🤝‍🧑
 Rapport des séances :
 * [Rapport de la séance du 10 décembre 2020](https://github.com/M4verickFr/polychess/wiki/S%C3%A9ance-10-decembre)
 * [Rapport de la séance du 15 décembre 2020](https://github.com/M4verickFr/polychess/wiki/S%C3%A9ance-15-d%C3%A9cembre)
-
+* [Rapport de la séance du 17 décembre 2020](https://github.com/M4verickFr/polychess/wiki/S%C3%A9ance-17-d%C3%A9cembre)
 
 # Polychess (en)
 
@@ -26,5 +26,7 @@ Project members : 🧑‍🤝‍🧑
 Seance report :
 * [Report of the session of 10 December 2020](https://github.com/M4verickFr/polychess/wiki/S%C3%A9ance-10-decembre)
 * [Report of the session of 15 December 2020](https://github.com/M4verickFr/polychess/wiki/S%C3%A9ance-15-d%C3%A9cembre)
+* [Report of the session of 17 December 2020](https://github.com/M4verickFr/polychess/wiki/S%C3%A9ance-17-d%C3%A9cembre)
+
 
 

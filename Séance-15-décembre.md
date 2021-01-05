@@ -18,7 +18,7 @@
 
 # Session of 15 December 2020 (en)
 
-**Objective of the meeting of 15 December 2020** 
+**Objective of the session** 
 
 1. Go through the remaining tasks
 2. Check turn management problem (who should play?)

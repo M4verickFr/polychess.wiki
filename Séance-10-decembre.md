@@ -8,7 +8,7 @@
 4. Découverte des règles et du jeu d'échec en général.
 5. Découverte de la librairie Chess de python. 
 
-**Tâches réalisés**
+**Tâches réalisées**
 
 Création des groupes de travail, création et mise en place des outils de communications (Discord pour notre groupe). Mise en place du projet dans GIT-HUB et installation du projet sur l’environnement des membres du groupe. Découvrir les règles et le jeu d'échec en général. 
 Découverte de la librairie Chess de python. 

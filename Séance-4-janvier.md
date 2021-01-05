@@ -1,4 +1,4 @@
-# Séance du 4 janvier 2020 (fr)
+# Séance du 4 janvier 2021 (fr)
 
 **Objectif de la séance** 
 
@@ -16,7 +16,7 @@
 3. Création du livre d'ouverture
 4. Fonction de jeu contre une IA en cours de développement (fin de cette partie pour la prochaine séance)
 
-# Session of 17 December 2020 (en)
+# Session of 4 January 2021 (en)
 
 **Objective of the session** 
 

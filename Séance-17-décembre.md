@@ -17,7 +17,7 @@
 
 # Session of 17 December 2020 (en)
 
-**Objective of the meeting of 17 December 2020** 
+**Objective of the session** 
 
 1. Function for playing Lichess
 2. Storage of parts in PGN format

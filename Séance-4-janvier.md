@@ -9,7 +9,7 @@
 5. Terminer les fonctions qui permettent de jouer contre une IA
 
 
-**Tâches réalisés**
+**Tâches réalisées**
 
 1. Partie principale du protocole UCI (améliorations possible à venir)
 2. Fonctions pour transformer l'échiquier en texte et format SVG

@@ -8,7 +8,7 @@
 4. Commencer à étudier la fonction AlphaBeta
 5. Permettre de jouer contre une IA avec la fonction MinMax
 
-**Tâches réalisés**
+**Tâches réalisées**
 
 1. Ensemble des fonction et des test sur Lichess
 2. Stockage PGN 

@@ -16,7 +16,7 @@ Découverte de la librairie Chess de python.
 # Session of 10 December 2020 (fr)
 
 
-**Objective of the meeting of 10 December 2020** 
+**Objective of the session of 10 December 2020** 
 
 1. Construction of the working groups
 2. Creation and implementation of communication tools

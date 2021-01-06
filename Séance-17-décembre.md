@@ -10,7 +10,7 @@
 
 **Tâches réalisées**
 
-1. Ensemble des fonction et des test sur Lichess
+1. Ensemble des fonctions et des tests sur Lichess
 2. Stockage PGN 
 3. Fonction Minmax presque fonctionnelle
 4. Fonction IA avec MinMax fonctionnelle

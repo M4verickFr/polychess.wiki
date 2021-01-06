@@ -11,7 +11,7 @@
 
 **Tâches réalisées**
 
-1. Partie principale du protocole UCI (améliorations possible à venir)
+1. Partie principale du protocole UCI (améliorations possibles à venir)
 2. Fonctions pour transformer l'échiquier en texte et format SVG
 3. Création du livre d'ouverture
 4. Fonction de jeu contre une IA en cours de développement (fin de cette partie pour la prochaine séance)

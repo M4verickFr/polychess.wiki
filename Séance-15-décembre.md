@@ -4,12 +4,12 @@
 
 1. Faire le tour des tâches restantes
 2. Vérifier problème de la gestion du tour (qui doit jouer ?)
-3. Faire la gestion des mouvement de l'IA
+3. Faire la gestion des mouvements de l'IA
 4. Faire des recherches sur l'algorithme Min/Max
 
 **Tâches réalisées**
 
-1. Bilan des tâches restantes/effectuées
+1. Bilan des tâches restante/effectuées
 2. Correction d'un bug sur la gestion des tours
 3. Modification des mouvements de l'IA (chercher le meilleur coup)
 4. Recherche sur l’algorithme Min/Max
